@@ -1,0 +1,89 @@
+body{
+width: 100%;
+margin: 0;
+font-family: Arial, sans-serif;
+font-size: 18px;
+background: #1a1a1a;
+color: white;
+}
+
+header{
+text-align: center;
+border: 3px solid #ccc;
+background: #000000;
+color: gold;
+width: 100%;
+}
+
+nav{
+width: 90%;
+background: #4b0082;
+border: 3px solid #ccc;
+margin-left: 5%;
+margin-bottom: 20px;
+text-align: center;
+}
+
+nav a{
+display: inline-block;
+text-align: center;
+text-decoration: none;
+color: white;
+padding: 10px 20px;
+margin: 5px;
+background: #606681;
+border-radius: 3px;
+}
+
+nav a:hover{
+background-color: gold;
+color: black;
+text-transform: uppercase;
+}
+
+section{
+display: block;
+width: 90%;
+margin-left: 5%;
+background: #2e2e2e;
+border: 3px solid gold;
+}
+
+article{
+width: 90%;
+margin-left: 5%;
+text-align: center;
+border: 1px solid gold;
+font-family: "Georgia", Serif;
+font-size: 16px;
+background: mediumvioletred;
+color: white;
+}
+
+footer{
+width: 100%;
+padding: 10px 0px 10px 0px;
+background-color: #000000;
+text-align: center;
+color: gold;
+}
+
+fieldset{
+background-color: #4b0082;
+color: white;
+width: 80%;
+margin-left: 7.5%;
+}
+
+legend{color: gold;}
+
+table{
+background: white;
+color: black;
+margin-left: 5%;
+}
+
+img{
+width: 200px;
+height: 200px;
+}
